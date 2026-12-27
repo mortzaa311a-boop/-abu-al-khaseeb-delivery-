@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>توصيل أبو الخصيب</title>
+<style>
+body{font-family:Arial;background:#f3f5f7;padding:20px}
+main{background:white;padding:22px;border-radius:18px}
+input,textarea,button{
+box-sizing:border-box;width:100%;padding:14px;
+margin:7px 0;border-radius:10px;
+border:1px solid #ccc;font:inherit
+}
+button{background:#16834b;color:white;border:0}
+</style>
+</head>
+<body>
+<main>
+<h1>🛵 توصيل أبو الخصيب</h1>
+<p>طلب توصيل جديد — نسخة تجريبية</p>
+<form onsubmit="event.preventDefault();document.getElementById('result').textContent='تمت تجربة الطلب بنجاح، لم يُرسل إلى سائق.'">
+<input required placeholder="اسم الزبون">
+<input required type="tel" placeholder="رقم الهاتف">
+<input required placeholder="عنوان الاستلام">
+<input required placeholder="عنوان التوصيل">
+<textarea placeholder="ملاحظات الطلب"></textarea>
+<button type="submit">تجربة تأكيد الطلب</button>
+</form>
+<p id="result"></p>
+</main>
+</body>
+</html>
